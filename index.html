@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Routelle | Delivery route planning software for local fleets</title>
+<meta name="description" content="Routelle plans, dispatches and tracks local deliveries. Cut kilometres by 23%, keep customers informed, and book a free demo in 20 minutes.">
+<meta property="og:title" content="Routelle | Deliver more orders with fewer kilometres">
+<meta property="og:image" content="img/og.jpg"><meta property="og:description" content="Route planning, driver app and live tracking for local delivery fleets.">
+<meta name="theme-color" content="#F9FAFB">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="core.css"><link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Routelle","applicationCategory":"BusinessApplication","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"380"}}</script>
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="logo" href="#top" aria-label="Routelle home"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0F172A"/><path d="M9 22c0-6 5-5 7-8s0-5 4-5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="9" cy="22" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#fff"/></svg>Routelle</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#features">Product</a><a href="#proof">Customers</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    <button class="cta" data-book>Book a demo</button>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero">
+  <p class="eyebrow"><span data-i="bolt"></span>Route planning for local fleets</p>
+  <h1>Deliver more orders with fewer kilometres.</h1>
+  <p class="lead">Routelle turns a messy list of addresses into optimised routes, sends them to your drivers, and keeps every customer updated automatically.</p>
+  <div class="cta-row"><button class="cta big" data-book>Book a free demo</button><a class="link" href="#solution">See how it works <span data-i="arrow"></span></a></div>
+  <div class="proof-row">
+    <div class="stack"><i><img src="img/amara.jpg" alt="" width="38" height="38"></i><i><img src="img/julien.jpg" alt="" width="38" height="38"></i><i><img src="img/daniel.jpg" alt="" width="38" height="38"></i></div>
+    <p><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.9/5</b> from 380 reviews &middot; <b>1,200+</b> fleets on Routelle</p>
+  </div>
+
+  <div class="mock" aria-label="Routelle dashboard preview">
+    <div class="mock-bar"><i></i><i></i><i></i><span>app.routelle.com/routes/12</span></div>
+    <div class="mock-body">
+      <aside><p class="m-h">Today</p>
+        <div class="m-r on"><b>Route 12</b><small>6 stops &middot; Amara</small></div><div class="m-r"><b>Route 13</b><small>9 stops &middot; Luc</small></div><div class="m-r"><b>Route 14</b><small>7 stops &middot; Inès</small></div>
+        <div class="m-k"><small>Saved today</small><b>38 km</b></div></aside>
+      <div class="m-map">
+        <svg id="map" viewBox="0 0 520 330" role="img" aria-label="Route map with a courier moving between stops">
+          <rect width="520" height="330" fill="#EEF2F7"/>
+          <g fill="#fff"><rect x="20" y="20" width="110" height="70" rx="8"/><rect x="150" y="20" width="90" height="70" rx="8"/><rect x="260" y="20" width="120" height="70" rx="8"/><rect x="400" y="20" width="100" height="70" rx="8"/><rect x="20" y="110" width="70" height="90" rx="8"/><rect x="110" y="110" width="130" height="90" rx="8"/><rect x="260" y="110" width="60" height="90" rx="8"/><rect x="340" y="110" width="160" height="90" rx="8"/><rect x="20" y="220" width="130" height="90" rx="8"/><rect x="170" y="220" width="100" height="90" rx="8"/><rect x="290" y="220" width="90" height="90" rx="8"/><rect x="400" y="220" width="100" height="90" rx="8"/></g>
+          <path id="route" d="M42 285 C100 275 110 215 190 210 S265 100 330 105 S440 175 478 58" fill="none" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 12"/>
+          <path id="done" d="M42 285 C100 275 110 215 190 210 S265 100 330 105 S440 175 478 58" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+          <g id="pins"></g><g id="courier"><circle r="15" fill="#0F172A" opacity=".15"/><circle r="8" fill="#0F172A" stroke="#fff" stroke-width="3"/></g>
+        </svg>
+        <div class="float"><span data-i="check"></span><div><b id="evt">Delivered 09:32</b><small>Oakline Pharmacy &middot; signed</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="logos" aria-label="Trusted by"><p>Trusted by local fleets across 14 countries</p><div><span>Fresh Crate</span><span>PETALE&amp;FILS</span><span>northbake</span><span>Medi<b>Go</b></span><span>Harbor Co.</span></div></section>
+
+<section class="sec" id="solution">
+  <div class="head"><p class="kicker">The problem</p><h2>Planning by hand costs you every single morning.</h2></div>
+  <div class="trio">
+    <article><span data-i="clock"></span><p class="pain">Two hours a day lost on spreadsheets and phone calls.</p><p class="fix"><span data-i="check"></span>Routes planned in 11 minutes, with one click to dispatch.</p></article>
+    <article><span data-i="truck"></span><p class="pain">Drivers zigzag across town, burning fuel and overtime.</p><p class="fix"><span data-i="check"></span>Optimised stop order cuts distance by 23% on average.</p></article>
+    <article><span data-i="phone"></span><p class="pain">Customers keep calling to ask where their order is.</p><p class="fix"><span data-i="check"></span>Automatic tracking links answer before they ask.</p></article>
+  </div>
+</section>
+
+<section class="sec" id="workflow">
+  <div class="head"><p class="kicker">One workflow</p><h2>From depot to doorstep, without the phone calls.</h2></div>
+  <div class="story3">
+    <div class="ph"><img src="img/depot.jpg" alt="Dispatcher planning the day's routes on a laptop in a small depot" width="900" height="600" loading="lazy"><div><b>1. Plan at the depot</b><p>Import the day's orders and get optimised routes in minutes.</p></div></div>
+    <div class="ph"><img src="img/driver.jpg" alt="Delivery driver holding a parcel beside an open white van" width="1000" height="667" loading="lazy"><div><b>2. Drive the best route</b><p>Each driver gets stops in the right order on their phone.</p></div></div>
+    <div class="ph"><img src="img/customer.jpg" alt="Smiling customer receiving a parcel at her front door" width="700" height="700" loading="lazy"><div><b>3. Customers stay informed</b><p>Live tracking and proof of delivery, no support call needed.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="features">
+  <div class="head"><p class="kicker">The product</p><h2>Everything a delivery team needs, in one calm workspace.</h2></div>
+  <div class="bento">
+    <article class="b b-l"><span data-i="route"></span><h3>Route optimisation</h3><p>Balances load, time windows and driver shifts. Drag any stop to another van and totals update instantly.</p>
+      <div class="vs"><div><svg viewBox="0 0 140 80" aria-hidden="true"><path d="M10 66L100 14 30 22 124 62 56 70 112 30 20 44z" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linejoin="round"/></svg><small>By hand</small><b>148 km</b></div><div class="good"><svg viewBox="0 0 140 80" aria-hidden="true"><path d="M10 66C34 66 34 44 58 44s24 22 46 6 22-34 30-40" fill="none" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round"/></svg><small>Routelle</small><b>114 km</b></div></div></article>
+    <article class="b b-s"><span data-i="pin"></span><h3>Live tracking links</h3><p>A branded page with ETA and driver name. No app for the customer.</p><div class="eta"><small>Arriving in</small><b>6 min</b><i><u></u></i></div></article>
+    <article class="b b-s"><span data-i="shield"></span><h3>Proof of delivery</h3><p>Photo, signature or PIN, stored with the order.</p><svg class="sig" viewBox="0 0 200 50" aria-hidden="true"><path d="M6 36c14-26 22-26 18-4s12 8 20-6 8 16 22 4 12-20 26-10 10 18 26 6 18-6 30-10" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/></svg></article>
+    <article class="b b-s"><span data-i="chart"></span><h3>Cost analytics</h3><p>Cost per stop, fuel and on-time rate by driver.</p><div class="bars" aria-hidden="true"><i style="--h:40%"></i><i style="--h:58%"></i><i style="--h:46%"></i><i style="--h:72%"></i><i style="--h:88%"></i></div></article>
+    <article class="b b-m"><span data-i="phone"></span><h3>Driver app that works offline</h3><p>Routes, notes and scans stay on the phone and sync when the signal returns.</p><img class="tile-img" src="img/driver-app.jpg" alt="Driver checking a planned route on a smartphone next to a white van" width="600" height="750" loading="lazy"></article>
+    <article class="b b-m"><span data-i="box"></span><h3>Plug into your shop</h3><p>Import from CSV, Shopify or WooCommerce, and push statuses back automatically.</p><div class="tags"><span>CSV</span><span>Shopify</span><span>WooCommerce</span><span>API</span></div></article>
+  </div>
+</section>
+
+<section class="sec" id="proof">
+  <div class="head"><p class="kicker">Results</p><h2>Teams that switched do not go back.</h2></div>
+  <div class="stats"><div><b>23%</b><span>fewer kilometres</span></div><div><b>11 min</b><span>to plan a full day</span></div><div><b>-62%</b><span>"where is my order" calls</span></div></div>
+  <div class="quotes">
+    <figure><blockquote>We used to lose two hours every morning on a whiteboard. Now the plan is ready before the coffee is.</blockquote><figcaption><span class="av"><img src="img/amara.jpg" alt="Amara Okafor" width="52" height="52" loading="lazy"></span><div><b>Amara Okafor</b><small>Operations lead, Fresh Crate</small></div><em>-31% fuel cost</em></figcaption></figure>
+    <figure><blockquote>Customers stopped calling to ask where their flowers were. That alone paid for the subscription.</blockquote><figcaption><span class="av"><img src="img/julien.jpg" alt="Julien Marchetti" width="52" height="52" loading="lazy"></span><div><b>Julien Marchetti</b><small>Owner, Pétale &amp; Fils</small></div><em>-62% support calls</em></figcaption></figure>
+    <figure><blockquote>Eight drivers, one screen. I finally know which routes make money and which ones do not.</blockquote><figcaption><span class="av"><img src="img/daniel.jpg" alt="Daniel Mbeki" width="52" height="52" loading="lazy"></span><div><b>Daniel Mbeki</b><small>Founder, Medi Go</small></div><em>+19% stops per day</em></figcaption></figure>
+  </div>
+  <p class="fine-note">Sample content for a concept project. Replace with real customer quotes, photos and results.</p>
+</section>
+
+<section class="sec" id="pricing">
+  <div class="head center"><p class="kicker">Pricing</p><h2>Simple plans. Start free for 14 days.</h2></div>
+  <div class="plans">
+    <article class="plan"><h3>Solo</h3><p class="for">One driver, up to 60 stops a day.</p><p class="price">$29<span>/month</span></p><ul><li>Route optimisation</li><li>Driver app</li><li>Tracking links</li></ul><button class="cta ghost" data-pay="solo" data-plan="Solo plan">Start free trial</button></article>
+    <article class="plan pop"><span class="badge">Most popular</span><h3>Team</h3><p class="for">Up to 10 drivers and a shared dispatch board.</p><p class="price">$89<span>/month</span></p><ul><li>Everything in Solo</li><li>Proof of delivery</li><li>Time windows and shifts</li><li>Shopify and WooCommerce sync</li></ul><button class="cta" data-pay="team" data-plan="Team plan">Start free trial</button></article>
+    <article class="plan"><h3>Fleet</h3><p class="for">Larger operations with custom rules.</p><p class="price">Custom</p><ul><li>Unlimited drivers</li><li>API and webhooks</li><li>Dedicated onboarding</li></ul><button class="cta ghost" data-pay="fleet" data-plan="Fleet plan">Talk to sales</button></article>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="head"><p class="kicker">FAQ</p><h2>Questions before you decide.</h2></div>
+  <div class="faq">
+    <details open><summary>Is there a long contract?</summary><p>No. Plans are monthly and you can cancel in two clicks. Your data can be exported as CSV or PDF at any time.</p></details>
+    <details><summary>How long does setup take?</summary><p>Most teams dispatch their first optimised route the same afternoon. If you can export a spreadsheet, you can start.</p></details>
+    <details><summary>Do my drivers need special phones?</summary><p>No. The driver app runs on any recent Android or iPhone, and works in a browser as a fallback.</p></details>
+    <details><summary>Will it work with my online shop?</summary><p>Yes. Routelle connects to Shopify and WooCommerce, imports CSV files, and offers an API for custom systems.</p></details>
+    <details><summary>Is my customers' data safe?</summary><p>Data is encrypted in transit and at rest, hosted in the EU, and never shared or sold.</p></details>
+  </div>
+</section>
+
+<section class="final"><div><h2>See your own routes planned in 20 minutes.</h2><p>Send us a typical day. We plan it live and show you what changes.</p></div><div class="final-cta"><button class="cta big" data-book>Book a free demo</button><a class="wa-btn" data-wa="Hello Routelle, I would like a demo."><span data-i="wa"></span>WhatsApp us</a></div></section>
+</main>
+
+<footer class="foot">
+  <div class="f-brand"><a class="logo" href="#top">Routelle</a><p>Route planning, dispatch and tracking for local delivery fleets.</p><a class="wa-btn dark" data-wa="Hello Routelle, I have a question."><span data-i="wa"></span>WhatsApp Business</a></div>
+  <div><h4>Quick links</h4><a href="#features">Product</a><a href="#proof">Customers</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <div><h4>Legal</h4><a href="#">Privacy policy</a><a href="#">Terms of service</a><a href="#">Cookies</a></div>
+  <form data-form="Routelle: footer enquiry" novalidate><h4>Ask us anything</h4><input name="email" type="email" placeholder="Your email" aria-label="Email" required><textarea name="message" rows="2" placeholder="Your question" aria-label="Message" required></textarea><input class="sr" name="_gotcha" tabindex="-1" autocomplete="off"><button class="cta sm" type="submit">Send</button><p class="f-msg" role="status" aria-live="polite"></p></form>
+  <p class="copy">&copy; <span data-year></span> Routelle. Concept project: names, figures and testimonials are fictional.</p>
+</footer>
+
+<script src="config.js"></script><script src="core.js"></script><script src="hero.js"></script>
+</body></html>
